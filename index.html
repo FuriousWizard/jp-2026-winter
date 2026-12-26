@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026–2027 日本冬雪跨年 9 天 8 晚 · 方案 D+A 终极行动手册</title>
+<style>
+  :root{
+    --ink:#1b1d21; --muted:#616773; --line:#e4e2dc; --paper:#f8f7f3; --card:#ffffff;
+    --osa:#2d4a7c; --jzk:#176b87; --nob:#9c3d28; --hkd:#9a6b16; --aom:#a62639; --tyo:#3f4856;
+    --ok:#1c7a42; --warn:#b3541e; --no:#a61d24; --accent:#176b87;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",Segoe UI,Roboto,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  header{background:linear-gradient(135deg,#182b49 0%,#176b87 42%,#9c3d28 76%,#a62639 100%);color:#fff;padding:42px 20px 34px}
+  header .wrap{max-width:1080px;margin:0 auto}
+  header h1{margin:0 0 8px;font-size:30px;letter-spacing:.4px}
+  header p{margin:4px 0;opacity:.93;font-size:15px}
+  .sticky-nav{position:sticky;top:0;z-index:50;background:rgba(248,247,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:8px 16px;overflow-x:auto;white-space:nowrap}
+  .sticky-nav .wrap{max-width:1080px;margin:0 auto;display:flex;gap:8px;align-items:center}
+  .nav-btn{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:#eceae3;border:1px solid transparent;transition:.15s}
+  .nav-btn:hover{background:#dfdcd2;border-color:#ccc}
+  main{max-width:1080px;margin:0 auto;padding:20px}
+  section{margin:30px 0}
+  h2{font-size:22px;border-left:5px solid var(--accent);padding-left:12px;margin:0 0 14px}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;margin:0 4px 2px 0;vertical-align:middle}
+  .pill.ok{background:#e2f4e9;color:var(--ok)}
+  .pill.warn{background:#fcebe0;color:var(--warn)}
+  .pill.no{background:#fce2e3;color:var(--no)}
+  .pill.info{background:#e2eff5;color:var(--jzk)}
+  .pill.gold{background:#f7eed6;color:var(--hkd)}
+  .pill.buf{background:#ece9f8;color:#4a3596}
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+  .card h4{margin:0 0 8px;font-size:15.5px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.5px}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{background:#f1efe8;font-weight:600}
+  tr:last-child td{border-bottom:none}
+  .day{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:18px 0;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.03)}
+  .day .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 20px;color:#fff}
+  .day.osa .head{background:var(--osa)}
+  .day.jzk .head{background:var(--jzk)}
+  .day.nob .head{background:var(--nob)}
+  .day.hkd .head{background:var(--hkd)}
+  .day.aom .head{background:var(--aom)}
+  .day.tyo .head{background:var(--tyo)}
+  .day .head .d{font-size:19px;font-weight:700}
+  .day .head .sub{font-size:13.5px;opacity:.92}
+  .day .body{padding:14px 20px 18px}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+  .tab-btn{cursor:pointer;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:#f4f2ec;color:var(--ink);font-size:13px;font-weight:600;transition:.15s}
+  .tab-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .pane{display:none}
+  .pane.active{display:block}
+  .slot{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .slot:last-child{border-bottom:none}
+  .slot .k{font-weight:700;color:var(--muted);font-size:13px;padding-top:2px}
+  .slot ul{margin:0;padding-left:18px}
+  .slot li{margin:3px 0}
+  .box{border-radius:10px;padding:10px 14px;font-size:13.5px;margin:10px 0;border:1px solid}
+  .box.buffer{background:#f3f0fc;border-color:#d5ccf2;color:#2e225e}
+  .box.warn{background:#fff7eb;border-color:#f0d6a8;color:#6e3c0d}
+  .box.danger{background:#fdeeee;border-color:#f2c2c2;color:#78181c}
+  .box.meal{background:#f4faf6;border-color:#c6e5d0;color:#154a28}
+  .check-item{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-bottom:1px dashed var(--line);font-size:14px}
+  .check-item:last-child{border-bottom:none}
+  .check-item input{margin-top:4px;transform:scale(1.2);cursor:pointer}
+  .check-item.done{opacity:.55;text-decoration:line-through}
+  a{color:var(--jzk);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .route-svg{width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+  .foot{color:var(--muted);font-size:12.5px;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+  @media (max-width:640px){header h1{font-size:23px}.slot{grid-template-columns:1fr}.slot .k{padding-top:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>2026–2027 日本冬雪跨年 · 方案 D+A 终极行动手册</h1>
+    <p>2026.12.26（周六）上海出发 → 2027.01.03（周日）返抵上海 · 9 天 8 晚 · 2 成人（一男一女）</p>
+    <p>大阪暖身 → 定山溪顶配桑拿 → 登别滝乃家 → 函馆百万雪夜景 → 🚄 青函海底隧道 → 星野青森屋 → 羽田/成田零过夜返沪</p>
+    <p style="margin-top:10px">
+      <span class="pill ok">全部 8 晚住宿已落实</span>
+      <span class="pill ok">全部 4 机票+2 JR+3 预约大巴已出票</span>
+      <span class="pill buf">双级缓冲 30–60 分钟</span>
+      <span class="pill gold">跨社媒实测 × 地道日料主场升级</span>
+      <span class="pill warn">年末停业与冬季封路全量排雷</span>
+    </p>
+  </div>
+</header>
+
+<nav class="sticky-nav">
+  <div class="wrap">
+    <a class="nav-btn" href="#map">交通图与状态</a>
+    <a class="nav-btn" href="#alerts">除夕避坑红榜</a>
+    <a class="nav-btn" href="#meals">9 天饮食总览</a>
+    <a class="nav-btn" href="#d1">D1 大阪</a>
+    <a class="nav-btn" href="#d2">D2 定山溪</a>
+    <a class="nav-btn" href="#d3">D3 休日湯</a>
+    <a class="nav-btn" href="#d4">D4 滝乃家</a>
+    <a class="nav-btn" href="#d5">D5 函馆夜景</a>
+    <a class="nav-btn" href="#d6">D6 谷地头跨年</a>
+    <a class="nav-btn" href="#d7">D7 跨海青森屋</a>
+    <a class="nav-btn" href="#d8">D8 八食烤海鲜</a>
+    <a class="nav-btn" href="#d9">D9 羽田返沪</a>
+    <a class="nav-btn" href="#todo">行前必办清单</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ 0. 全程交通图与 19 段预订状态 ============ -->
+<section id="map">
+  <h2>0. 全程 19 段交通图 &amp; 预订状态总览</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;font-size:13px">
+    <span class="pill ok">✅ 已出票 / 已预约：11 段（绿实线）</span>
+    <span class="pill no">⏳ 待抵店锁定：仅剩 1 段（红橙高亮：12/29 10:00 定山溪→札幌，12/27 入住前台约冬季定额出租车）</span>
+    <span class="pill info">🔵 不用提前定 · 现场随时有位：7 段（蓝虚线 · 刷 Suica / 现场买 / 打车）</span>
+  </div>
+  <svg class="route-svg" viewBox="0 0 1040 438" aria-label="全程 19 段交通图与预订状态">
+    <defs>
+      <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M0 1L10 5L0 9z" fill="#1c7a42"/>
+      </marker>
+      <marker id="arr-need" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M0 1L10 5L0 9z" fill="#c92a2a"/>
+      </marker>
+      <marker id="arr-free" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M0 1L10 5L0 9z" fill="#2b6cb0"/>
+      </marker>
+    </defs>
+
+    <!-- 背景分区卡片 -->
+    <rect x="8" y="8" width="1024" height="126" rx="12" fill="#f7f9fc" stroke="#e2e8f0"/>
+    <rect x="8" y="144" width="1024" height="126" rx="12" fill="#fdfaf5" stroke="#efe3ce"/>
+    <rect x="8" y="280" width="1024" height="126" rx="12" fill="#fcf6f7" stroke="#f0d9dc"/>
+
+    <!-- 分区标题 -->
+    <text x="22" y="28" font-size="12" font-weight="700" fill="#2d4a7c">轨道一 · D1–D2 去程进雪国（上海 → 大阪 → 新千岁 → 定山溪）</text>
+    <text x="22" y="164" font-size="12" font-weight="700" fill="#9c3d28">轨道二 · D4–D6 北海道温泉跨年线（定山溪 → 札幌 → 登别 → 函馆）</text>
+    <text x="22" y="300" font-size="12" font-weight="700" fill="#a62639">轨道三 · D7–D9 跨青函海底隧道 → 星野青森屋 → 羽田/成田返沪</text>
+
+    <!-- ===== 轨道一连线与状态标签 (y=86) ===== -->
+    <line x1="75" y1="86" x2="226" y2="86" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="92" y="42" width="120" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="152" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#145a30">✈️ 春秋 9C6581</text>
+    <text x="152" y="70" text-anchor="middle" font-size="10" fill="#1c7a42">已出票 ✅</text>
+
+    <line x1="250" y1="86" x2="401" y2="86" stroke="#2b6cb0" stroke-width="2.4" stroke-dasharray="5,4" marker-end="url(#arr-free)"/>
+    <rect x="267" y="42" width="120" height="34" rx="7" fill="#e6f2fa" stroke="#2b6cb0"/>
+    <text x="327" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e4e79">🚆 Rapi:t / 急行</text>
+    <text x="327" y="70" text-anchor="middle" font-size="10" fill="#2b6cb0">不用定 · 随时有位</text>
+
+    <line x1="425" y1="86" x2="576" y2="86" stroke="#2b6cb0" stroke-width="2.4" stroke-dasharray="5,4" marker-end="url(#arr-free)"/>
+    <rect x="442" y="42" width="120" height="34" rx="7" fill="#e6f2fa" stroke="#2b6cb0"/>
+    <text x="502" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e4e79">🚕/🚇 + 07:30电铁</text>
+    <text x="502" y="70" text-anchor="middle" font-size="10" fill="#2b6cb0">不用定 · 随时有位</text>
+
+    <line x1="600" y1="86" x2="751" y2="86" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="617" y="42" width="120" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="677" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#145a30">✈️ 捷星 GK153</text>
+    <text x="677" y="70" text-anchor="middle" font-size="10" fill="#1c7a42">已出票 ✅</text>
+
+    <line x1="775" y1="86" x2="941" y2="86" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="795" y="42" width="130" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="860" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#145a30">🚌 15:18 Liner直达</text>
+    <text x="860" y="70" text-anchor="middle" font-size="10" fill="#1c7a42">已出票 ✅</text>
+
+    <!-- 轨道一节点 -->
+    <circle cx="65" cy="86" r="9" fill="#3f4856"/><text x="65" y="109" text-anchor="middle" font-size="12" font-weight="700">上海 PVG</text><text x="65" y="124" text-anchor="middle" font-size="10.5" fill="#616773">12/26 15:15</text>
+    <circle cx="240" cy="86" r="9" fill="#2d4a7c"/><text x="240" y="109" text-anchor="middle" font-size="12" font-weight="700">关西 KIX</text><text x="240" y="124" text-anchor="middle" font-size="10.5" fill="#616773">T2→T1 摆渡免定</text>
+    <circle cx="415" cy="86" r="9" fill="#2d4a7c"/><text x="415" y="109" text-anchor="middle" font-size="12" font-weight="700">大阪心斋桥</text><text x="415" y="124" text-anchor="middle" font-size="10.5" fill="#616773">1N · KOKO</text>
+    <circle cx="590" cy="86" r="9" fill="#2d4a7c"/><text x="590" y="109" text-anchor="middle" font-size="12" font-weight="700">关西 T1</text><text x="590" y="124" text-anchor="middle" font-size="10.5" fill="#616773">12/27 09:50</text>
+    <circle cx="765" cy="86" r="9" fill="#176b87"/><text x="765" y="109" text-anchor="middle" font-size="12" font-weight="700">新千岁 CTS</text><text x="765" y="124" text-anchor="middle" font-size="10.5" fill="#616773">国内1F 20・21号</text>
+    <circle cx="955" cy="86" r="9" fill="#176b87"/><text x="955" y="109" text-anchor="middle" font-size="12" font-weight="700">定山溪景酒店</text><text x="955" y="124" text-anchor="middle" font-size="10.5" fill="#616773">2N · 12/27–29</text>
+
+    <!-- ===== 轨道二连线与状态标签 (y=222) ===== -->
+    <line x1="75" y1="222" x2="226" y2="222" stroke="#c92a2a" stroke-width="3.2" stroke-dasharray="6,3" marker-end="url(#arr-need)"/>
+    <rect x="86" y="177" width="132" height="36" rx="7" fill="#fde8e8" stroke="#c92a2a" stroke-width="1.8"/>
+    <text x="152" y="192" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a61d24">🚕 10:00 定额出租车</text>
+    <text x="152" y="206" text-anchor="middle" font-size="10" font-weight="700" fill="#c92a2a">⏳ 12/27 入住前台约!</text>
+
+    <line x1="250" y1="222" x2="401" y2="222" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="267" y="178" width="120" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="327" y="192" text-anchor="middle" font-size="10.5" font-weight="700" fill="#145a30">🚌 道南高速 2001</text>
+    <text x="327" y="206" text-anchor="middle" font-size="10" fill="#1c7a42">已出票 ✅ (13:40)</text>
+
+    <line x1="425" y1="222" x2="576" y2="222" stroke="#2b6cb0" stroke-width="2.4" stroke-dasharray="5,4" marker-end="url(#arr-free)"/>
+    <rect x="442" y="178" width="120" height="34" rx="7" fill="#e6f2fa" stroke="#2b6cb0"/>
+    <text x="502" y="192" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e4e79">🚕 出租车 / 🚌 公交</text>
+    <text x="502" y="206" text-anchor="middle" font-size="10" fill="#2b6cb0">不用定 · 随时有位</text>
+
+    <line x1="600" y1="222" x2="751" y2="222" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="617" y="178" width="120" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="677" y="192" text-anchor="middle" font-size="10.5" font-weight="700" fill="#145a30">🚆 JR 北斗 8 号*</text>
+    <text x="677" y="206" text-anchor="middle" font-size="10" fill="#1c7a42">已出票 ✅ (11:00)</text>
+
+    <line x1="775" y1="222" x2="941" y2="222" stroke="#2b6cb0" stroke-width="2.4" stroke-dasharray="5,4" marker-end="url(#arr-free)"/>
+    <rect x="795" y="178" width="130" height="34" rx="7" fill="#e6f2fa" stroke="#2b6cb0"/>
+    <text x="860" y="192" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e4e79">🚊 市电 / 🚠缆车 / 🚕</text>
+    <text x="860" y="206" text-anchor="middle" font-size="10" fill="#2b6cb0">不用定 · 随时有位</text>
+
+    <!-- 轨道二节点 -->
+    <circle cx="65" cy="222" r="9" fill="#176b87"/><text x="65" y="245" text-anchor="middle" font-size="12" font-weight="700">定山溪</text><text x="65" y="260" text-anchor="middle" font-size="10.5" fill="#616773">12/29 退房</text>
+    <circle cx="240" cy="222" r="9" fill="#9c3d28"/><text x="240" y="245" text-anchor="middle" font-size="12" font-weight="700">札幌站</text><text x="240" y="260" text-anchor="middle" font-size="10.5" fill="#616773">午饭+7号站台</text>
+    <circle cx="415" cy="222" r="9" fill="#9c3d28"/><text x="415" y="245" text-anchor="middle" font-size="12" font-weight="700">登别滝乃家</text><text x="415" y="260" text-anchor="middle" font-size="10.5" fill="#616773">1N · 12/29–30</text>
+    <circle cx="590" cy="222" r="9" fill="#9c3d28"/><text x="590" y="245" text-anchor="middle" font-size="12" font-weight="700">JR 登别站</text><text x="590" y="260" text-anchor="middle" font-size="10.5" fill="#616773">12/30 换实体票</text>
+    <circle cx="765" cy="222" r="9" fill="#9a6b16"/><text x="765" y="245" text-anchor="middle" font-size="12" font-weight="700">函馆 La Vista</text><text x="765" y="260" text-anchor="middle" font-size="10.5" fill="#616773">2N · 12/30–01/01</text>
+    <circle cx="955" cy="222" r="9" fill="#9a6b16"/><text x="955" y="245" text-anchor="middle" font-size="12" font-weight="700">函馆市内游</text><text x="955" y="260" text-anchor="middle" font-size="10.5" fill="#616773">山顶·五棱郭·谷地头</text>
+
+    <!-- ===== 轨道三连线与状态标签 (y=358) ===== -->
+    <line x1="68" y1="358" x2="198" y2="358" stroke="#2b6cb0" stroke-width="2.4" stroke-dasharray="5,4" marker-end="url(#arr-free)"/>
+    <rect x="78" y="314" width="114" height="34" rx="7" fill="#e6f2fa" stroke="#2b6cb0"/>
+    <text x="135" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="#1e4e79">🚆 12:05 Liner</text>
+    <text x="135" y="342" text-anchor="middle" font-size="9.5" fill="#2b6cb0">刷Suica · 不用定</text>
+
+    <line x1="219" y1="358" x2="348" y2="358" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="228" y="314" width="114" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="285" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="#145a30">🚄 はやぶさ24*</text>
+    <text x="285" y="342" text-anchor="middle" font-size="9.5" fill="#1c7a42">已出票 ✅ (12:54)</text>
+
+    <line x1="369" y1="358" x2="498" y2="358" stroke="#2b6cb0" stroke-width="2.4" stroke-dasharray="5,4" marker-end="url(#arr-free)"/>
+    <rect x="378" y="314" width="114" height="34" rx="7" fill="#e6f2fa" stroke="#2b6cb0"/>
+    <text x="435" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="#1e4e79">🚆 14:35 青之森</text>
+    <text x="435" y="342" text-anchor="middle" font-size="9.5" fill="#2b6cb0">刷Suica · 不用定</text>
+
+    <line x1="519" y1="358" x2="648" y2="358" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="528" y="314" width="114" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="585" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="#145a30">🚌 15:10 接站车</text>
+    <text x="585" y="342" text-anchor="middle" font-size="9.5" fill="#1c7a42">已预约 ✅</text>
+
+    <line x1="669" y1="358" x2="803" y2="358" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="676" y="314" width="122" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="737" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="#145a30">🚌送机 + ✈️JL152</text>
+    <text x="737" y="342" text-anchor="middle" font-size="9.5" fill="#1c7a42">已全锁 ✅ (01/03)</text>
+
+    <line x1="824" y1="358" x2="955" y2="358" stroke="#1c7a42" stroke-width="3" marker-end="url(#arr-ok)"/>
+    <rect x="829" y="314" width="122" height="34" rx="7" fill="#e2f4e9" stroke="#1c7a42"/>
+    <text x="890" y="328" text-anchor="middle" font-size="10" font-weight="700" fill="#145a30">🚌利木津 + ✈️IJ005</text>
+    <text x="890" y="342" text-anchor="middle" font-size="9.5" fill="#1c7a42">已全锁 ✅ (14:40)</text>
+
+    <!-- 轨道三节点 -->
+    <circle cx="58" cy="358" r="9" fill="#9a6b16"/><text x="58" y="381" text-anchor="middle" font-size="11.5" font-weight="700">JR 函馆</text><text x="58" y="395" text-anchor="middle" font-size="10" fill="#616773">01/01 11:00退</text>
+    <circle cx="210" cy="358" r="9" fill="#9a6b16"/><text x="210" y="381" text-anchor="middle" font-size="11.5" font-weight="700">新函馆北斗</text><text x="210" y="395" text-anchor="middle" font-size="10" fill="#616773">留27m换乘</text>
+    <circle cx="360" cy="358" r="9" fill="#a62639"/><text x="360" y="381" text-anchor="middle" font-size="11.5" font-weight="700">八户站</text><text x="360" y="395" text-anchor="middle" font-size="10" fill="#616773">留20m转车</text>
+    <circle cx="510" cy="358" r="9" fill="#a62639"/><text x="510" y="381" text-anchor="middle" font-size="11.5" font-weight="700">三泽站</text><text x="510" y="395" text-anchor="middle" font-size="10" fill="#616773">西口上车</text>
+    <circle cx="660" cy="358" r="9" fill="#a62639"/><text x="660" y="381" text-anchor="middle" font-size="11.5" font-weight="700">星野青森屋</text><text x="660" y="395" text-anchor="middle" font-size="10" fill="#616773">2N · 含D8八食</text>
+    <circle cx="815" cy="358" r="9" fill="#3f4856"/><text x="815" y="381" text-anchor="middle" font-size="11.5" font-weight="700">羽田 HND</text><text x="815" y="395" text-anchor="middle" font-size="10" fill="#616773">T1→T3摆渡免定</text>
+    <circle cx="968" cy="358" r="9" fill="#3f4856"/><text x="968" y="381" text-anchor="middle" font-size="11.5" font-weight="700">成田→上海</text><text x="968" y="395" text-anchor="middle" font-size="10" fill="#616773">01/03 22:00抵</text>
+
+    <!-- 底部注释条 -->
+    <text x="520" y="427" text-anchor="middle" font-size="11.5" fill="#616773">另含 D8 (01/02) 青森屋 ↔ 八户八食中心（🚆 青之森铁道 + 🚌 100日元巴士 · 全程刷 Suica 不用定）｜ * JR 北斗8号 &amp; 新干线须抵北海道后在 JR 机换实体票</text>
+  </svg>
+
+  <div class="tabs" style="margin-top:16px" id="tr-filters">
+    <button class="tab-btn active" onclick="filterTr(this,'all')">全部交通 (19)</button>
+    <button class="tab-btn" onclick="filterTr(this,'booked')">✅ 已出票 / 已预约 (11)</button>
+    <button class="tab-btn" onclick="filterTr(this,'need')">⏳ 12/27 前台约出租车 (1)</button>
+    <button class="tab-btn" onclick="filterTr(this,'free')">🔵 不用定 · 随时有位 (7)</button>
+  </div>
+  <table id="tr-table">
+    <thead><tr><th style="width:11%">日期</th><th style="width:23%">区间</th><th style="width:24%">交通方式与精确班次</th><th style="width:17%">预订状态</th><th>预约规则与实操要点</th></tr></thead>
+    <tbody>
+      <tr data-st="booked"><td><b>12/26</b> D1</td><td>上海浦东 T2 → 关西 T2</td><td>✈️ 春秋 <code>9C6581</code> (15:15→18:30)</td><td><span class="pill ok">已出票 ✅</span></td><td>行前核 20kg 托运额</td></tr>
+      <tr data-st="free"><td><b>12/26</b> D1</td><td>关西 T2→T1→难波→心斋桥</td><td>🚌 摆渡 + 🚆 南海 Rapi:t/急行 + 🚇/🚕</td><td><span class="pill info">不用定 · 随时有位</span></td><td>现场买 Rapi:t 或刷 Suica 乘南海急行；心斋桥走「北 7 电梯」</td></tr>
+      <tr data-st="free"><td><b>12/27</b> D2</td><td>心斋桥 → 难波 → 关西 T1</td><td>🚕 07:05 打车(或地铁) + 🚆 07:30 Rapi:t</td><td><span class="pill info">不用定 · 随时有位</span></td><td>车站现场买票即可（兜底 08:00 班 08:39 到）</td></tr>
+      <tr data-st="booked"><td><b>12/27</b> D2</td><td>关西 T1 → 新千岁 CTS D</td><td>✈️ 捷星日本 <code>GK153</code> (09:50→11:50)</td><td><span class="pill ok">已出票 ✅</span></td><td>国内段免入境；严控 7kg 手提，核 20kg 托运</td></tr>
+      <tr data-st="booked"><td><b>12/27</b> D2</td><td>新千岁国内 1F → 定山溪</td><td>🚌 定山溪 Liner <code>CP00101</code> (15:18→17:07)</td><td><span class="pill ok">已出票 ✅</span></td><td>国内 1F 20・21 号站，直抵定山溪景酒店门口（7,000 JPY）</td></tr>
+      <tr data-st="need" style="background:#fff6f6"><td><b>12/29</b> D4</td><td><b>定山溪景酒店 → 札幌站（或真驹内站）</b></td><td>🚕 <b>冬季定额出租车</b> (10:00 发 · 一口价防雪堵)</td><td><span class="pill no">⏳ 12/27 前台约!</span></td><td><b>12/27 17:10 办入住直接亮 D4 日文卡请酒店前台电约！</b>直达札幌站南口约 11,100 JPY≈460 RMB，或至真驹内地铁站约 7,500 JPY≈310 RMB 转南北线 18m；兜底 08:40 走 3m 到始发站 <code>定山渓車庫前</code> 头排上 <code>快速 7/8</code> 公交</td></tr>
+      <tr data-st="booked"><td><b>12/29</b> D4</td><td>札幌 7 号站 → 登别温泉中央</td><td>🚌 道南高速 <code>2001便</code> (13:40→15:21)</td><td><span class="pill ok">已出票 ✅</span></td><td>日本生命札幌大厦前上车，走 2–3m 进滝乃家（7,600 JPY）</td></tr>
+      <tr data-st="free"><td><b>12/30</b> D5</td><td>登别滝乃家 → JR 登别站</td><td>🚕 出租车 15m (~2,800 JPY) 或 🚌 公交</td><td><span class="pill info">不用定 · 随时有位</span></td><td>09:50 退房请前台直接叫车，留足 40m 换实体票</td></tr>
+      <tr data-st="booked"><td><b>12/30</b> D5</td><td>JR 登别 → JR 函馆</td><td>🚆 JR 特急北斗 8 号 (11:00→13:35)</td><td><span class="pill ok">已出票 ✅</span></td><td>全车指定席，<b>须在北海道 JR 机换纸质实体票</b>；到站打车 5m 到 La Vista</td></tr>
+      <tr data-st="free"><td><b>12/30–31</b></td><td>函馆市内：山顶/五棱郭/谷地头</td><td>🚊 函馆市电 / 🚠 函馆山缆车 / 🚕 出租车</td><td><span class="pill info">不用定 · 随时有位</span></td><td>刷 Suica 或现场购票；注意 12/31 缆车 17:30 末班上山</td></tr>
+      <tr data-st="free"><td><b>01/01</b> D7</td><td>JR 函馆 → 新函馆北斗</td><td>🚕 打车 5m + 🚆 12:05 函馆 Liner (22m)</td><td><span class="pill info">不用定 · 随时有位</span></td><td>全自由席，直接刷手机 Suica（440 JPY/人）</td></tr>
+      <tr data-st="booked"><td><b>01/01</b> D7</td><td>新函馆北斗 → 八户 *(青函隧道)*</td><td>🚄 新干线 <code>はやぶさ 24 号</code> (12:54→14:15)</td><td><span class="pill ok">已出票 ✅</span></td><td>换乘留 27m；如为取票码同在北海道 JR 机换实体票</td></tr>
+      <tr data-st="free"><td><b>01/01</b> D7</td><td>八户站 → 三泽站</td><td>🚆 青之森铁道 (14:35→15:03，28m)</td><td><span class="pill info">不用定 · 随时有位</span></td><td>全自由席，八户与三泽站均直接刷手机 Suica（680 JPY/人）</td></tr>
+      <tr data-st="booked"><td><b>01/01</b> D7</td><td>三泽站西口 → 星野青森屋</td><td>🚌 青森屋免费接站巴士 (15:10→15:13)</td><td><span class="pill ok">已预约 ✅</span></td><td>12/10 已于 Asoview 免费订妥（兜底打车 3m ~700 JPY）</td></tr>
+      <tr data-st="free"><td><b>01/02</b> D8</td><td>青森屋 ↔ 八户八食中心 *(外拓)*</td><td>🚌 园车 + 🚆 青之森 + 🚌 八食 100 日元巴士</td><td><span class="pill info">不用定 · 随时有位</span></td><td>全程刷手机 Suica，东口 4 号站台乘车（去 11:45/12:30/13:30）</td></tr>
+      <tr data-st="booked"><td><b>01/03</b> D9</td><td>星野青森屋 → 三泽机场</td><td>🚌 青森屋免费送机巴士 (08:30→08:50)</td><td><span class="pill ok">已预约 ✅</span></td><td>Asoview 已订妥，提前 60m 抵机场</td></tr>
+      <tr data-st="booked"><td><b>01/03</b> D9</td><td>三泽 MSJ → 羽田 T1 → T3</td><td>✈️ 日航 <code>JL152</code> (09:50→11:15) + 🚌 摆渡车</td><td><span class="pill ok">已出票 ✅</span></td><td>含 2×23kg 托运；羽田 T1→T3 免费摆渡车免定随坐</td></tr>
+      <tr data-st="booked"><td><b>01/03</b> D9</td><td>羽田 T3 (5号站台) → 成田 T3</td><td>🚌 利木津直达大巴 (14:40→16:07)</td><td><span class="pill ok">已出票 ✅</span></td><td>7,200 JPY 已付；防堵轨道兜底：京急快特直通京成 Access（刷 Suica 免定）</td></tr>
+      <tr data-st="booked"><td><b>01/03</b> D9</td><td>东京成田 T3 → 上海浦东 T2</td><td>✈️ 春秋日本 <code>IJ005</code> (19:20→22:00)</td><td><span class="pill ok">已出票 ✅</span></td><td>严控 7kg 手提，核 20kg 托运，提前 45–50m 截载</td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h4>✈️ 机票 &amp; 🚆 指定席 JR（已全部出票）</h4>
+      <ul style="margin:0;padding-left:18px;font-size:13.5px">
+        <li><b>12/26</b> 春秋 <code>9C6581</code> 15:15 浦东T2 → 18:30 关西T2 <span class="pill warn">核20kg托运</span></li>
+        <li><b>12/27</b> 捷星 <code>GK153</code> 09:50 关西T1 → 11:50 新千岁D <span class="pill warn">严查7kg手提</span></li>
+        <li><b>12/30</b> JR 特急北斗 8 号 11:00 登别 → 13:35 函馆 <span class="pill ok">乘车+特急全</span></li>
+        <li><b>01/01</b> 🚄 新干线 <code>はやぶさ 24 号</code> 12:54 新函馆北斗 → 14:15 八户</li>
+        <li><b>01/03</b> 日航 <code>JL152</code> 09:50 三泽 → 11:15 羽田T1 <span class="pill ok">2×23kg</span></li>
+        <li><b>01/03</b> 春秋日本 <code>IJ005</code> 19:20 成田T3 → 22:00 浦东T2 <span class="pill warn">核托运+7kg</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>🏨 5 家酒店 8 晚（全部落袋 · 隐私脱敏）</h4>
+      <ul style="margin:0;padding-left:18px;font-size:13.5px">
+        <li><b>12/26 (1N)</b> KOKO HOTEL 大阪心斋桥（南船场 3-3-17）</li>
+        <li><b>12/27–29 (2N)</b> 定山溪景酒店（含早晚餐）<span class="pill warn">12/27入住前台约定额出租车</span></li>
+        <li><b>12/29–30 (1N)</b> 登别温泉乡 滝乃家（AY 房 1 泊 2 食 · 12/21 前免费退）</li>
+        <li><b>12/30–01/01 (2N)</b> La Vista 函馆湾本馆（含海鲜丼早 + <b>免费夜鸣拉面/雪糕</b> · <b>0元到付</b> · 12/22 前退）</li>
+        <li><b>01/01–03 (2N)</b> 星野 青森屋（2 泊 4 食 + 两晚晚餐 &amp; 两日早餐全时段 + 睡魔祭 + 三泽接站 + 送机全锁 ✅）</li>
+        <li style="color:var(--ok)"><b>已清理 ✅：</b>旧 0 元兜底「苫小牧多美迎」已于 12/10 在 Dormy 官网免费退订完毕</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1. 年末年初实查 × 跨社媒避坑红榜 ============ -->
+<section id="alerts">
+  <h2>1. 年末年初实查 × 跨社媒避坑红榜（防扑空 &amp; 防网红刺客）</h2>
+  <table>
+    <thead><tr><th style="width:24%">地点 / 餐厅</th><th style="width:45%">实查营业实况 &amp; 跨社媒真实口碑（2026-12-26 ~ 2027-01-03）</th><th>行程对策</th></tr></thead>
+    <tbody>
+      <tr><td><b>大阪御堂筋灯海 vs 味乃家</b></td><td><span class="pill ok">御堂筋灯海 11/03–12/31 亮至 01:00</span> 4km 银杏灯海就在心斋桥门口；<span class="pill no">味乃家本店 22:00 闭店</span>（21 点后勿去）</td><td>12/26 晚选营业至 23–24 点的 <b>松阪牛 M / 一斗 / 福太郎</b>，顺游御堂筋+法善寺横丁</td></tr>
+      <tr><td><b>定山溪三大旧攻略坑 &amp;「休日湯」</b><br><span class="pill gold">SAUNACHELIN 2026 #5</span></td><td><span class="pill no">心の里定山 2025.03 已停日归</span>（限ふる川住客）；<span class="pill no">丰平峡大坝冬季封路</span>；<span class="pill warn">新·雪灯路 1 月下旬才开 / 二见吊桥查积雪公告</span>；<span class="pill ok">休日湯年中无休男女双顶配</span>（2,960 JPY，<b>馆内严格私語禁止</b>）</td><td>避开旧坑；12/28 主打 <b>定山源泉公园 + 山ノ風マチ + 休日湯</b> 沉浸 2.5–3 小时</td></tr>
+      <tr><td><b>登别「鬼火の路」vs 大汤沼</b></td><td><span class="pill ok">鬼火の路 全年日落–21:30 点灯</span>；<span class="pill no">大汤沼车行道/停车场冬季闭锁</span></td><td>12/29 傍晚专注拍地狱谷鬼火の路 + 滝乃家四大源泉，不折腾大汤沼</td></tr>
+      <tr><td><b>村上海胆 vs 世壱屋 &amp; 朝市</b></td><td><span class="pill no">村上海胆 12/31–01/04 休业</span>（但小红书口碑远稳于早市网红店）；<span class="pill ok">世壱屋 12/30–31 照开·TableCheck 可约</span>（⚠️ 小红书吐槽偏游客高价 9,460 JPY/2 份且偶不够甜）；<span class="pill warn">朝市盯防活蟹掉包·中午前收摊</span></td><td>想吃最稳海胆 <b>放 12/30 冲村上海胆</b>；12/31 朝市早去吃活乌贼/きくよ食堂（或约世壱屋）</td></tr>
+      <tr><td><b>函馆除夕停业/限外带名店群</b></td><td><span class="pill no">12/31 踩雷重灾区！</span> あじさい（12/30 仅午市 L.O. 15:00，12/31 休）、一文字、小いけ均休；根室花丸/函太郎仅外带；幸运小丑 15:00 截单；<b>BEGIRAMA 午市 13:38 即截排</b></td><td><b>Begirama 虾汤咖喱</b>（放 12/30 晚市 17:20 排第一轮）、寿司、盐味拉面<b>全前移至 12/30</b></td></tr>
+      <tr><td><b>函馆除夕照开日料 &amp; 甜品</b></td><td><span class="pill ok">海鮮炉端 北乃路（步行 3m）&amp; 雅家 年中无休</span>（⚠️ 实测两家 12/31 均关网约须致电；<b>雅家海湾店 12/30 Tabelog 可网约 ○ ✅</b>）；<span class="pill ok">Angelique 可丽饼 12/29–31 开 10–17</span>；<span class="pill warn">ふさや(旧冨紗家)纯电约 / BEGIRAMA 予約不可</span></td><td>12/30 晚可网约雅家海湾店或电约ふさや；12/31 尽早致电北乃路/雅家/ふさや，饭后可一休直订 8F <b>Le Mont Gagyu</b></td></tr>
+      <tr><td><b>函馆冬季机位红黑榜</b></td><td><span class="pill ok">八幡坂彩灯节 12/01–02/28 亮至 22:00</span>（加热防滑）；<span class="pill ok">六花亭渔火通 2F 全海景</span>（先取号）；<span class="pill no">立待岬冬季封车 / 金森圣诞树 12/25 已撤 / 避雷六花亭五棱郭店</span>；<span class="pill warn">12/31 缆车 17:30 末班</span></td><td>百万夜景死锁 <b>12/30 16:20</b>（<b>手套塞暖宝宝！</b>）；12/31 走元町/八幡坂 + 谷地头 + 护国神社</td></tr>
+      <tr><td><b>函馆「谷地头温泉」</b></td><td><span class="pill ok">12/31 照常 06:00–22:00</span>（最终入场 21:00，¥490）；男女对称五棱郭星形露天+男女桑拿；<span class="pill warn">馆内食堂已关·无免费毛巾</span></td><td>锁定 <b>12/31 下午</b>，自带酒店毛巾/洗漱小样</td></tr>
+      <tr><td><b>青森屋「浮汤 vs 元汤」&amp; 八食</b></td><td><span class="pill ok">青森屋正月睡魔七福神+雪灯笼</span>；<span class="pill warn">元汤偏简朴无雪景</span>；<span class="pill ok">八食中心 01/02 09:00 新春初卖</span>（17:00 关，认准 JR 八户站 100 日元巴士）；<span class="pill no">十和田美术馆 01/02 室内休</span></td><td>主力泡雪夜点灯 <b>浮汤</b>；01/02 午冲 <b>七厘村</b>（500 JPY/人，买海鲜说 BBQ、只吃原味别蘸偏咸桌盐），可选 <b>芜岛神社</b> 股市初诣</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 1.5 全 9 天餐饮含餐总览矩阵 ============ -->
+<section id="meals">
+  <h2>1.5 全 9 天餐饮含餐总览（酒店已含 12 顿正餐 + 2 顿免费夜鸣拉面）</h2>
+  <table>
+    <thead><tr><th style="width:15%">日期</th><th style="width:21%">早餐</th><th style="width:22%">午餐</th><th style="width:24%">晚餐</th><th style="width:18%">夜宵 / 免费加餐</th></tr></thead>
+    <tbody>
+      <tr><td><b>D1 · 12/26</b><br>上海 → 大阪</td><td>上海自理</td><td>上海/机场自理<br><span class="pill no">春秋 9C6581 无餐</span></td><td><span class="pill warn">外食·建议约</span><br>松阪牛焼肉 M / 一斗 / 多平 / 福太郎</td><td>—</td></tr>
+      <tr><td><b>D2 · 12/27</b><br>大阪 → 定山溪</td><td><span class="pill no">廉航无餐</span><br>08:10 抵 KIX T1 机场吃</td><td><span class="pill info">外食</span><br>新千岁 3F 豚丼名人/GARAKU/一幻 + 2F 玉米面包/苹果派/霜淇淋</td><td><span class="pill ok">🏨 酒店已含</span><br>定山溪景酒店 自助晚餐 (#1)</td><td>—</td></tr>
+      <tr><td><b>D3 · 12/28</b><br>定山溪</td><td><span class="pill ok">🏨 酒店已含</span><br>定山溪景酒店 自助早</td><td><span class="pill info">外食·周一全开</span><br>食堂いち / Exclamation / 雨ノ日と雪ノ日 / 大黒屋温泉馒头</td><td><span class="pill ok">🏨 酒店已含</span><br>定山溪景酒店 自助晚餐 (#2)</td><td>—</td></tr>
+      <tr><td><b>D4 · 12/29</b><br>定山溪 → 登别</td><td><span class="pill ok">🏨 酒店已含</span><br>定山溪景酒店 自助早</td><td><span class="pill info">外食·百名店圈</span><br>十勝豚丼いっぴん(同楼!) / 奥芝·ピカンティ / 一粒庵 / 花丸</td><td><span class="pill ok">🏨 酒店已含</span><br>登别滝乃家 <b>个室怀石会席</b> (19:00前)</td><td>—</td></tr>
+      <tr><td><b>D5 · 12/30</b><br>登别 → 函馆</td><td><span class="pill ok">🏨 酒店已含</span><br>登别滝乃家 精致日式早</td><td><span class="pill info">外食·名店前移</span><br>村上海胆 / Begirama 虾汤咖喱 / 花丸 / あじさい午市</td><td><span class="pill warn">外食·地道日料 P0</span><br>冨紗家 大门店 / 雅家 / いか清 / たじま / 阿佐利</td><td><span class="pill gold">🍜 酒店免费</span><br>La Vista 22–23点夜鸣拉面+雪糕</td></tr>
+      <tr><td><b>D6 · 12/31</b><br>函馆跨年夜</td><td><span class="pill ok">🏨 酒店已含</span><br>La Vista 无限量海鲜丼早 (#1)</td><td><span class="pill info">外食</span><br>朝市活乌贼/きくよ/世壱屋 + Angelique 可丽饼 / 六花亭渔火通</td><td><span class="pill warn">外食·地道日料 P0</span><br>海鮮炉端 北乃路 / 雅家 / 冨紗家 + 可选 8F 酒廊微醺</td><td><span class="pill gold">🍜 酒店免费</span><br>La Vista 22–23点夜鸣拉面+雪糕</td></tr>
+      <tr><td><b>D7 · 01/01</b><br>函馆 → 青森屋</td><td><span class="pill ok">🏨 酒店已含</span><br>La Vista 无限量海鲜丼早 (#2)</td><td><span class="pill info">外食·车上吃</span><br>JR 函馆站买海鲜/螃蟹铁路便当</td><td><span class="pill ok">🏨 酒店已含·已锁 ✅</span><br>青森屋 <b>17:30</b> <code>のれそれ食堂</code> 自助</td><td>自选园内酒场 *(至 23:00)*</td></tr>
+      <tr><td><b>D8 · 01/02</b><br>青森屋 × 八户</td><td><span class="pill ok">🏨 酒店已含·已锁 ✅</span><br>青森屋 <b>07:00</b> 自助早</td><td><span class="pill info">外食</span><br>八食中心七厘村(海胆/扇贝/大虾吃原味!) / 园内简餐</td><td><span class="pill ok">🏨 酒店已含·已锁 ✅</span><br>青森屋 <b>17:45</b> <code>のれそれ食堂</code> 自助</td><td>自选园内酒场 *(至 23:00)*</td></tr>
+      <tr><td><b>D9 · 01/03</b><br>三泽 → 返沪</td><td><span class="pill ok">🏨 酒店已含·已锁 ✅</span><br><b>07:15</b> 青森屋 最后自助早</td><td><span class="pill info">外食·1/3 照开</span><br>羽田花园 1F 花山宽乌冬 / 四代目菊川一整条鳗鱼 / 泉天空之汤</td><td><span class="pill no">廉航无餐·必看</span><br>16:30–18:50 <b>成田 T3 美食区：利久牛舌/大阪烧/乌冬</b></td><td>22:00 落地浦东</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 2. 每日详细 A/B/C 行动卡片 ============ -->
+<section id="days">
+  <h2>2. 9 天 8 晚每日 A / B / C 行动路线与餐厅选择</h2>
+
+  <!-- DAY 1 -->
+  <article class="day osa" id="d1">
+    <div class="head">
+      <div><span class="d">D1 · 12/26（周六）上海 → 大阪心斋桥</span><div class="sub">暖身夜宵日 · 宿 KOKO HOTEL 大阪心斋桥</div></div>
+      <div><span class="pill info">春秋 9C6581 15:15→18:30 KIX T2</span></div>
+    </div>
+    <div class="body">
+      <div class="box buffer"><b>🛡️ 交通与容错（大站跨楼留 60m）：</b>18:30 落 KIX T2 → 入境取箱 ~45m → 免费摆渡车 10m 至 T1 关西机场站（~19:35）→ <b>南海特急 Rapi:t</b>（38m 抵南海难波）→ 御堂筋线 1 站至心斋桥站，<b>走地下街「クリスタ長堀 北 7 电梯」</b>直行 50m 到酒店（~20:40）。<b>兜底：</b>南海难波直接打车 5m（约 <code>1,000 JPY ≈ 42 RMB</code>）免拖箱倒地铁；Rapi:t 满座改南海机场急行（45m 刷 Suica）。</div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d1-a')">Plan A · 心斋桥夜宵主线</button>
+        <button class="tab-btn" onclick="sw(this,'d1-b')">Plan B · 航班延误极简兜底</button>
+      </div>
+      <div id="d1-a" class="pane active">
+        <div class="slot"><div class="k">20:45–22:30</div><div>放完箱子出心斋桥即打卡 <b>⭐ 御堂筋冬季灯海</b>（11/03–12/31 亮至 <b>深夜 01:00</b>！心斋桥→难波段最出片）→ 吃提前约好的顶级和牛烤肉或大阪烧 → 顺路走 2m 逛 <b>法善寺横丁</b> 苔藓不动尊灯笼古巷 &amp; 格力高夜景，药妆补买迷你暖宝宝（函馆山塞手套用！）。</div></div>
+        <div class="slot"><div class="k">22:50</div><div>回 KOKO 整理次早大箱重量（严防次早捷星超重！），23:15 前早睡迎战早班机。</div></div>
+      </div>
+      <div id="d1-b" class="pane">
+        <div class="slot"><div class="k">21:30+</div><div>若 9C6581 延误超 1 小时，放弃远走，直接在心斋桥–道顿堀暗巷深夜吧台烤肉/铁板烧（至凌晨 05:00）解决，优先保障睡眠。</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早/午自理 · 晚外食建议约 · 小红书/百名店双核验）：</b><br>
+        • <b>早 / 午：</b><span class="pill no">廉航无餐</span> 上海出发前吃饱（春秋 <code>9C6581</code> 15:15–18:30 无机上餐）<br>
+        • <b>晚（20:45–22:30 周六 21:00 后实查营业 · 建议提前网约）：</b><br>
+        &nbsp;&nbsp;- <b>A 顶配不熏衣（推荐）：</b><a href="https://matsusaka-projects.com/" target="_blank" rel="noopener">松阪牛焼肉 M 官网</a>（至 23:00，中文店员讲解、包间稳妥；TableCheck 遇代理 403 换手机直连或电 <code>06-6211-2917</code>；官方中文代订实测 12/26 21:00 有位 ✅：<a href="https://mycon-jp.net/reservation/yakiniku-m-namba/zh-CN" target="_blank" rel="noopener">难波店</a> / <a href="https://mycon-jp.net/reservation/yakiniku-m-houzenji/zh-CN" target="_blank" rel="noopener">法善寺横丁店</a>，⚠️ 收 1,650 JPY/人 服务费）<br>
+        &nbsp;&nbsp;- <b>B 百名店 / 本地派：</b><b>板前焼肉 一斗 东心斋桥本店</b>（Tabelog 百名店，至 24:00，牛尾汤+和牛三明治必点；⚠️ 油烟大且易破 10,000+ JPY/人）或 <b>多平烤肉</b>（本地排队人均 4–5k JPY）<br>
+        &nbsp;&nbsp;- <b>C 大阪灵魂葱烧：</b><b>福太郎 千日前本店</b>（周六至 23:30+，Mix 炒面+大阪烧；⚠️ 每人强制 1 杯饮品、两人合点防腻；<span class="pill no">避雷味乃家 22:00 闭店</span>）；超晚兜底 <b>ぼんくら家</b>（至翌 05:00）</div>
+    </div>
+  </article>
+
+  <!-- DAY 2 -->
+  <article class="day jzk" id="d2">
+    <div class="head">
+      <div><span class="d">D2 · 12/27（周日）大阪 → 新千岁 → 定山溪景酒店</span><div class="sub">零换乘高容错抵达 · 宿定山溪景酒店（含晚餐）</div></div>
+      <div><span class="pill warn">早起日 07:05 出门</span><span class="pill info">捷星 GK153 09:50→11:50 CTS D</span></div>
+    </div>
+    <div class="body">
+      <div class="box buffer"><b>🛡️ 两段交通精准容错：</b><br>
+        ① <b>大阪赶机（两种都稳接 07:30 Rapi:t）：</b>省力选 <code>07:05</code> 酒店门口打车 5m（约 <b><code>1,000 JPY ≈ 42 RMB</code></b>）至南海难波；省钱选 <code>06:50</code> 坐御堂筋线 1 站地铁（<code>190 JPY/人 ≈ 8 RMB</code>，走北 7 电梯）至难波站再走 6m 到南海站 → 乘 <b>Rapi:t 07:30 发 → 08:10 抵关西机场站</b>（留足 <b>1h40m</b> 应付捷星 7kg 手提严查）。<b>兜底：</b>错过 07:30 立刻坐 <b>08:00 Rapi:t → 08:39 到</b>（仍留 71m）。<br>
+        ② <b>新千岁→定山溪（已出票 ✅）：</b>11:50 抵 CTS 国内线（免海关，12:20 出航站楼）→ 机场吃逛留足 <b>2h50m</b> 超厚缓冲 → 赴 <b>新千岁国内线 1F 20・21 号巴士站</b> 乘已出票 <b>15:18 <code>定山渓温泉ライナー</code>（CP00101，7,000 JPY）</b> → <b>17:07 直抵定山溪温泉东 2 丁目</b>（景酒店门口）！</div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d2-a')">Plan A · 机场拉面道场+15:18 直达（推荐）</button>
+        <button class="tab-btn" onclick="sw(this,'d2-b')">Plan B · 若航班延误错过 15:18 大巴兜底</button>
+      </div>
+      <div id="d2-a" class="pane active">
+        <div class="slot"><div class="k">12:25–15:00</div><div>下机先冲 2F Pokémon Store 旁瞄一眼 <b>美瑛选果 玉米面包</b>（1,800 JPY/盒限 2 盒，提前发黄牌，<b>两人分工一人排一人逛</b>，排太长果断放弃绝不耽误大巴！）→ 3F 吃豚丼名人 / GARAKU 汤咖喱 / 一幻 → 2F 扫 <b>きのとや牛乳/抹茶霜淇淋</b> + <b>札幌农学校现烤苹果派</b>（趁热吃！）+ Calbee+ 现炸薯条，15:00 前到国内 1F 20・21 号站候车。</div></div>
+        <div class="slot"><div class="k">17:10–22:30</div><div>抵定山溪景酒店办入住（<b>🚨 第一时间把 D4 日文卡递给前台，预约 12/29 10:00 冬季定额出租车回札幌！</b>）→ 吃酒店丰盛自助晚餐 → 首刷 <b>16F「星天」雪景露天风吕 + 全新自动 Löyly 桑拿 &amp; 10°C 暗室冷池</b>！</div></div>
+      </div>
+      <div id="d2-b" class="pane">
+        <div class="slot"><div class="k">延误兜底</div><div>15:18 直达大巴已出票 ✅；仅在捷星极端延误错过 15:18 大巴时启用：乘 JR 快速 Airport（37m）抵札幌站 → 转免预约定铁普通路线巴士（<code>快速 7/8</code>，刷 Suica，约 75m）直抵定山溪景酒店。</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早 KIX T1 · 午新千岁封神逛吃 · 晚酒店已含）：</b><br>
+        • <b>早：</b><span class="pill no">廉航无餐</span> 07:05 出门赶捷星 <code>GK153</code>（无机上餐），08:10 抵关西机场 KIX T1 后机场吃早餐<br>
+        • <b>午（新千岁国内线 3F 正餐 + 2F 甜品王者）：</b><span class="pill info">外食</span> <b>A 豚丼/汤咖喱：</b>3F <b>豚丼名人（ドライブインいとう）</b> 或 <b>GARAKU 汤咖喱机场店</b>（避开札幌大排，米饭选中份起！） ｜ <b>B 拉面/鲜鱼：</b>一幻鲜虾拉面 / 函太郎回转寿司（避雷对面梅光轩偏咸） ｜ <b>C 2F 必吃甜品：</b>美瑛选果玉米面包（佛系分工抢）+ <b>きのとや</b>牛乳/抹茶霜淇淋 + <b>札幌农学校</b> 480 JPY 现烤苹果派 &amp; 低甜霜淇淋 + Calbee+ / Milk Stand<br>
+        • <b>晚：</b><span class="pill ok">🏨 酒店已含</span> <b>定山溪景酒店 自助晚餐</b>（1 泊 2 食第 1 晚）</div>
+    </div>
+  </article>
+
+  <!-- DAY 3 -->
+  <article class="day jzk" id="d3">
+    <div class="head">
+      <div><span class="d">D3 · 12/28（周一）定山溪雪溪秘境 × SAUNACHELIN 2026 #5「休日湯」</span><div class="sub">自然醒 · 宿定山溪景酒店（含早晚餐）</div></div>
+      <div><span class="pill gold">⭐ 2026 全国 #5 顶配桑拿</span><span class="pill ok">男女独立双顶配</span></div>
+    </div>
+    <div class="body">
+      <div class="box warn"><b>⚠️ 定山溪冬季三大避坑：</b>① <b>心の里定山</b> 2025.03 已停日归（仅限ふる川住客）；② <b>丰平峡大坝</b> 冬季封路、<b>新·雪灯路</b> 1 月下旬才开；③ <b>二见吊桥</b> 冬季偶有积雪整修限行，出发前查定山溪官网公告！</div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d3-a')">Plan A · 源泉公园+山ノ風マチ+休日湯（主线）</button>
+        <button class="tab-btn" onclick="sw(this,'d3-b')">Plan B · 冬季雪中漂流（仅现金）+休日湯</button>
+        <button class="tab-btn" onclick="sw(this,'d3-c')">Plan C · 暴雪纯松弛躺平</button>
+      </div>
+      <div id="d3-a" class="pane active">
+        <div class="slot"><div class="k">09:00–11:15</div><div>自然醒慢吃早餐 → 逛 <b>定山源泉公园</b>（免费雪中足汤+温泉煮蛋，带小毛巾与零钱）&amp; <b>二见公园/红吊桥</b>（视当周积雪开放）→ 顺买 <b>大黒屋商店</b> 百年现蒸温泉馒头（卖完即止）。</div></div>
+        <div class="slot"><div class="k">11:15–14:00</div><div>网红美学街区 <b>「山ノ風マチ」</b>（周一全开！）：吃炭烤定食（食堂いち务必 11 点前冲）或 Exclamation 足汤面包 + <b>坂ノ上の最中</b>（IG 出片窗景）+ <b>雨ノ日と雪ノ日</b> 美瑛牛乳 Gelato / 披萨。</div></div>
+        <div class="slot"><div class="k">14:30–17:30</div><div><b>⭐ 王牌日归：休日ビルヂング「休日湯」</b>（2,960 JPY，男女独立双顶配：山景露天「三身浴乃湯」+ HARVIA 自动 Löyly 默浴桑拿 + 10°C 深水冷池 + 宝矿力畅饮；<b>⚠️ 馆内严格禁止交谈「私語禁止」</b>），沉浸 2.5–3 小时！</div></div>
+        <div class="slot"><div class="k">18:00+</div><div>回酒店吃晚餐（定山溪夜间无独立餐厅且偶有防熊提示），晚间自由二刷 16F 星天雪夜露天。</div></div>
+      </div>
+      <div id="d3-b" class="pane">
+        <div class="slot"><div class="k">09:30–12:30</div><div>提前网约定山溪冬季限定 <b>「丰平川雪中橡皮艇漂流」</b>（约 1.5h，09:30 / 11:30 / 14:00 三班推荐中午场，赏冰瀑与野生小鹿；<b>⚠️ 仅收现金</b>，不到 500 RMB），中午吃山ノ風マチ，15:00 进「休日湯」冰火两重天回血。</div></div>
+      </div>
+      <div id="d3-c" class="pane">
+        <div class="slot"><div class="k">10:00–17:30</div><div>若遇大风雪或前天略累：上午酒店慢泡看雪，午后直接打车 5m 去「山ノ風マチ」喝咖啡 + 进「休日湯」泡透，零体力消耗。</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早/晚酒店已含 · 午定山溪实查 12/28 周一全开！）：</b><br>
+        • <b>早：</b><span class="pill ok">🏨 酒店已含</span> <b>定山溪景酒店 自助早餐</b><br>
+        • <b>午（周一全开）：</b><span class="pill info">外食</span> <b>A 山ノ風マチ：</b>2F <b>食堂いち</b>（油淋鸡/炭烤鲑鱼定食，⚠️ 排极慢须 11:00 开门前冲）或 1F <b>Exclamation Bakery</b> 足汤面包 + <b>坂ノ上の最中</b> / ハレとケ苹果派 ｜ <b>B 冰淇淋/百年小吃：</b><b>雨ノ日と雪ノ日</b>（美瑛牛乳 14 款 Gelato + 窑烤披萨）+ <b>大黒屋商店</b> 温泉馒头 / 玉屋荞麦面 ｜ <b>C 馆内：</b>早进「休日湯」轻食+宝矿力畅饮<br>
+        • <b>晚：</b><span class="pill ok">🏨 酒店已含</span> <b>定山溪景酒店 自助晚餐</b>（1 泊 2 食第 2 晚）</div>
+    </div>
+  </article>
+
+  <!-- DAY 4 -->
+  <article class="day nob" id="d4">
+    <div class="head">
+      <div><span class="d">D4 · 12/29（周二）定山溪 → 札幌午饭 → 登别温泉乡 滝乃家</span><div class="sub">顶级御宿沉浸日 · 宿登别滝乃家（个室怀石 1 泊 2 食）</div></div>
+      <div><span class="pill gold">⭐ 登别第一名宿</span><span class="pill buf">双段缓冲 50–150m</span></div>
+    </div>
+    <div class="body">
+      <div class="box buffer"><b>🛡️ 两段精准换乘与三级防雪兜底（最终拍板：12/27 入住酒店前台约冬季定额出租车！）：</b><br>
+        ① <b>定山溪→札幌（主方案：12/27 17:10 办入住直接请前台约车！）：</b>切勿 12/29 早上临时用 GO/Uber 叫车！抵店立刻递下方日文卡，提前 40h 请前台电约 <b>12/29 10:00 冬季一口价「定额出租车」</b>（2 成人+2 大箱塞后备箱，不因雪堵跳表）：<br>
+        &nbsp;&nbsp;• <b>选 A（一步直达推荐）：</b>直达 <b>札幌站南口 / 日本生命札幌大厦</b>（60–80m，约 <code>11,100 JPY ≈ 460 RMB</code>）<br>
+        &nbsp;&nbsp;• <b>选 B（防市区雪堵省 ~130 元）：</b>至 <b>地铁「真驹内站」</b>（35–45m，约 <code>7,500 JPY ≈ 310 RMB</code>）→ 刷 Suica 转地铁南北线 18m（<code>290 JPY/人</code>）直抵札幌站 *(定山溪无地铁站，真驹内为最近地铁站)*<br>
+        &nbsp;&nbsp;• <b>公交兜底（仅当出租车全满）：</b><code>08:40</code> 退房走 3–4m 去始发站 <b><code>定山渓車庫前</code></b> 排头位进空车厢稳放 2 大箱（避开 09:30–10:30 退房高峰被拒载！12/29 走周末时刻表，查 <code>バスキタ！じょうてつ</code>），刷 Suica 乘 <b><code>快速 7/8</code></b> 直达札幌站（<code>960 JPY/人 ≈ 40 RMB</code>）或 <b><code>12 路</code></b> 到真驹内转地铁。<br>
+        ② <b>札幌→登别（已出票 ✅）：</b>大箱存札幌站寄存柜吃午饭 → <code>13:15</code> 到 <b>札幌駅前 7 号站台（北3条西4丁目·日本生命札幌大厦前，南口走 4m）</b> → 乘已出票 <b>道南 <code>高速おんせん号 2001便</code> 13:40 → 15:21 登别温泉中央</b>（走 2–3m 进滝乃家！）。<br>
+        ③ <b>极端暴雪终极底牌：</b>万一连 13:40 登别大巴也错过，在札幌站直接买 <b>JR 特急北斗 / 铃兰号</b>（每小时有车，仅 74m 到 JR 登别站）→ 打车 15m（约 <code>2,800 JPY ≈ 116 RMB</code>）直达滝乃家，哪怕 16:00 才到札幌仍稳在 17:45 入住，绝不误 19:00 怀石晚餐！</div>
+      <div class="box warn"><b>📱 12/27 办入住直接亮屏给定山溪景酒店前台看的日文约车卡：</b><br>
+        <div style="background:#fff;border:1px dashed #d4a45a;border-radius:8px;padding:10px 12px;margin-top:6px;color:#1b1d21;font-size:13.5px;line-height:1.7">
+          すみません、<b>12月29日（火）</b>のチェックアウト後のタクシー予約をお願いできますでしょうか？<br>
+          ・日時：<b>12月29日（火）10:00発</b>（または 10:15発）<br>
+          ・人数と荷物：<b>大人2名 ＋ 大きいスーツケース2個</b><br>
+          ・希望：<b>冬季定額タクシー</b>を1台手配したいです。<br>
+          ・目的地：<b>札幌駅南口</b>（または <b>地下鉄・真駒内駅</b> ※それぞれの定額料金を教えてください）<br>
+          よろしくお願いいたします。
+        </div>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d4-a')">Plan A · 札幌名店午饭 + 登别地狱谷 + 滝乃家</button>
+        <button class="tab-btn" onclick="sw(this,'d4-b')">Plan B · 省心直冲登别温泉街</button>
+      </div>
+      <div id="d4-a" class="pane active">
+        <div class="slot"><div class="k">11:00–13:10</div><div>札幌站步行 5 分钟圈吃米其林/百名店午饭（最零焦虑：<b>十勝豚丼 いっぴん 日本生命大厦店</b>就在 13:40 登别大巴 7 号站台同栋楼！若冲根室花丸下车先拿号，&gt;45m 立刻切；顺看 <b>駅前通灯饰</b> 街景）。</div></div>
+        <div class="slot"><div class="k">15:20–22:30</div><div>抵登别先存包进滝乃家 → 15:45 步行 5–8m 逛 <b>登别地狱谷</b>，卡点拍日落后亮灯的 <b>⭐ 「鬼火の路」</b>（全年日落–21:30 点灯，硫磺雪烟极具异世界氛围！⚠️ 大汤沼冬季闭锁别折腾）→ 16:45 泡 <b>5F「云井之汤」雪林露天</b> → 18:30 <b>个室怀石晚餐</b> → 睡前泡 <b>1F「地绿之汤」四大源泉</b>！</div></div>
+      </div>
+      <div id="d4-b" class="pane">
+        <div class="slot"><div class="k">11:00–16:00</div><div>若不想在札幌站折腾寄存，在札幌站直接买高颜值车站便当带去登别，或乘早班 JR 提前 14:00 到登别温泉街喝热牛奶+逛极乐通+地狱谷，16:00 准点进滝乃家。</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早定山溪已含 · 午札幌 5m 圈米其林/百名店 · 晚滝乃家已含）：</b><br>
+        • <b>早：</b><span class="pill ok">🏨 酒店已含</span> <b>定山溪景酒店 自助早餐</b>（退房前享完，赶 10:00 定额出租车；若走公交兜底则 08:00 早吃）<br>
+        • <b>午（实查 12/29 均正常营业）：</b><span class="pill info">外食</span> <b>A 零绕路推荐：</b><b>十勝豚丼 いっぴん</b>（<b>日本生命大厦店就在 7 号站台同楼！</b>吃完下楼上车） ｜ <b>B 汤咖喱/米其林拉面：</b>奥芝商店 駅前創成寺 / <b>ピカンティ</b>（米其林）/ <b>hirihiri 2号</b>（百名店）/ <b>ラーメン一粒庵</b>（米其林必比登） ｜ <b>C 寿司：</b>JR 塔 6F 根室花まる（10:55 先冲拿号）<br>
+        • <b>晚：</b><span class="pill ok">🏨 酒店已含</span> <b>登别温泉乡 滝乃家 个室怀石会席晚餐</b>（19:00 前须入席）</div>
+    </div>
+  </article>
+
+  <!-- DAY 5 -->
+  <article class="day hkd" id="d5">
+    <div class="head">
+      <div><span class="d">D5 · 12/30（周三）登别 → 函馆（百万雪夜景正常营业日）</span><div class="sub">必吃寿司/拉面日 · 宿 La Vista 函馆湾本馆（0 元到付）</div></div>
+      <div><span class="pill ok">JR 北斗 8 号 11:00→13:35</span><span class="pill gold">⭐ 函馆山百万雪夜景</span></div>
+    </div>
+    <div class="body">
+      <div class="box buffer"><b>🛡️ 登别下山容错（留 40m）：</b>09:50 退房，请滝乃家前台叫出租车 15m（约 <code>2,800 JPY ≈ 116 RMB</code>）或搭 ~10:05 道南巴士赴 JR 登别站 → 10:20 到站换/核实体票 → <b>11:00 北斗 8 号 → 13:35 抵函馆站</b> → 打车 5m（约 <code>800 JPY ≈ 33 RMB</code>）抵 La Vista 存箱。</div>
+      <div class="box warn"><b>⚠️ 餐饮错峰关键：</b>明天（12/31）<b>村上海胆、あじさい（今日仅午市 L.O. 15:00！）、一文字均休业，根室花丸/函太郎仅外带</b>；今天务必先吃海胆/寿司/盐味拉面 + 晚间冲 <b>Begirama 虾汤咖喱</b>或 <b>冨紗家本地居酒屋</b>！</div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d5-a')">Plan A · 除夕停业名店 + 八幡坂彩灯 + 16:20 函馆山 + 冨紗家</button>
+        <button class="tab-btn" onclick="sw(this,'d5-b')">Plan B · 若今晚风雪封山（与 12/31 互换）</button>
+        <button class="tab-btn" onclick="sw(this,'d5-c')">Plan C · Begirama 晚市第一轮 + 百年寿喜烧</button>
+      </div>
+      <div id="d5-a" class="pane active">
+        <div class="slot"><div class="k">13:50–16:00</div><div>速吃除夕停业名店（村上海胆 / 根室花丸 / あじさい午市 L.O. 15:00）→ 15:00 办入住 → 逛酒店对面 <b>金森红砖雪景</b>（注：巨型圣诞树 12/25 已撤）+ 顺拍 <b>八幡坂冬季彩灯节</b>（12/01–02/28 日落–22:00 亮灯，加热防滑！）。</div></div>
+        <div class="slot"><div class="k">16:20–18:00</div><div>步行 12m（或打车 5m）乘缆车上函馆山（日落前 30–40m 占前排拍蓝调+百万雪夜景！<b>🚨 小红书保命秘籍：手套里务必塞两片迷你暖宝宝，否则山顶极寒冻僵手！</b>）。</div></div>
+        <div class="slot"><div class="k">18:30–23:00</div><div>下山直奔提前预约的 <b>焼 函館 冨紗家 大门店</b>（857+ 赞本地宝藏居酒屋）或 <b>雅家 / いか清</b> → 回酒店泡 <b>13F 红褐海景露天</b> + 免费雪糕 + 22:00 免费夜鸣拉面！</div></div>
+      </div>
+      <div id="d5-b" class="pane">
+        <div class="slot"><div class="k">16:00–21:00</div><div>若遇大雾/暴雪导致缆车停运，不硬等：直接安心去 <b>冨紗家 / 雅家 / 大门横丁</b> 喝热清酒吃海鲜，将函馆山挪至 12/31 下午 16:00 补冲（除夕末班上山 17:30）。</div></div>
+      </div>
+      <div id="d5-c" class="pane">
+        <div class="slot"><div class="k">14:30–20:30</div><div>下午逛金森买 Snaffle's 一口芝士蛋糕 → 若想吃 <b>SOUPCURRY BEGIRAMA</b>（午市 13:38 截排赶不上），17:20 抢排晚市第一轮，或 18:30 赴电约的 <b>阿佐利本店百年和牛寿喜烧</b>（+81-138-23-0421）！</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早滝乃家已含 · 午/晚地道日式名店主场 · 夜宵 La Vista 免费）：</b><br>
+        • <b>早：</b><span class="pill ok">🏨 酒店已含</span> <b>登别温泉乡 滝乃家 精致日式早餐</b>（09:00 享完退房下山）<br>
+        • <b>午（除夕休业/无堂食名店前移今日）：</b><span class="pill info">外食</span> <b>A 村上海胆 / 寿司：</b><b>うに むらかみ（村上海胆）</b>（12/31 休业故必放今天！海胆丼+芝士蒸海胆绝赞）或 根室花まる / 函太郎 ｜ <b>B 盐味拉面：</b><b>あじさい 紅店</b>（⚠️ 12/30 仅午市 L.O. 15:00！）或 函馆麺や一文字 ｜ <b>C 汤咖喱平替：</b>函馆站旁 <b>KINGBEAR</b> 炸鸡块汤咖喱 / <b>Soup Curry mog mog</b>（BEGIRAMA 午市 13:38 截排宜放 17:20 晚市）<br>
+        • <b>晚（地道日式烟火气主场！）：</b><span class="pill warn">P0 实开核验</span> <b>A 小红书 857+ 赞宝藏居酒屋：</b><a href="https://tabelog.com/hokkaido/A0105/A010501/1008098/" target="_blank" rel="noopener">はこだて ふさや 大門店（旧名 冨紗家）</a>（16:30–22:00，烧鸟 ~200 JPY/串、毛蟹、日文菜单牛肠铁板烧，<b>纯电约 <code>0138-26-0064</code></b>） ｜ <b>B 实测 12/30 可网约 ○ ✅ / 汤咖喱：</b><a href="https://tabelog.com/hokkaido/A0105/A010501/1076730/" target="_blank" rel="noopener">函館ダイニング 雅家 ベイエリア店</a>（酒店旁，12/30 Tabelog 有位 ✅）或 <a href="https://begirama.com/" target="_blank" rel="noopener">SOUPCURRY BEGIRAMA</a>（<b>明确 <code>予約不可</code> 纯排队</b>，17:20 抢晚市第一轮换虾汤底+炸鸡块，电 <code>0138-76-9923</code> 核年底营业）或 いか清 / たじま（百名店） ｜ <b>C 百年寿喜烧：</b><b>阿佐利本店</b>（电约 <code>+81-138-23-0421</code>）或 村上海胆 2 号店<br>
+        • <b>夜宵：</b><span class="pill gold">🍜 酒店免费</span> <b>La Vista 函馆湾 免费夜鸣拉面（22:00–23:00）+ 13F 泡汤后免费雪糕</b></div>
+    </div>
+  </article>
+
+  <!-- DAY 6 -->
+  <article class="day hkd" id="d6">
+    <div class="head">
+      <div><span class="d">D6 · 12/31（周四 · 跨年夜）朝市 → 爆火甜品/海景 → 谷地头百年名汤 → 地道日料跨年</span><div class="sub">剔除看猴 · 宿 La Vista 函馆湾本馆</div></div>
+      <div><span class="pill ok">谷地头除夕照常 06–22</span><span class="pill gold">⭐ 百年星形露天+地道炉端烧跨年</span></div>
+    </div>
+    <div class="body">
+      <div class="box danger"><b>🚨 除夕 4 大硬避坑（跨社媒实查）：</b>① <b>朝市</b>中午前收摊且<b>盯防活蟹掉包死蟹</b>；② <b>村上海胆</b> 12/31 休业（除夕吃海胆选 <b>世壱屋 TableCheck</b> 或平价 <b>きくよ食堂</b>）；③ <b>立待岬冬季封车</b>勿打车，<b>六花亭避雷五棱郭店</b>选渔火通店；④ <b>谷地头温泉</b>无免费毛巾洗漱务必自带！</div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d6-a')">Plan A · 朝市+爆火甜品/海景+谷地头+地道日料跨年（主线）</button>
+        <button class="tab-btn" onclick="sw(this,'d6-b')">Plan B · 遇暴雪全步行/短打车版</button>
+        <button class="tab-btn" onclick="sw(this,'d6-c')">Plan C · 极简房内雪夜烤串跨年</button>
+      </div>
+      <div id="d6-a" class="pane active">
+        <div class="slot"><div class="k">07:45–11:00</div><div>吃全网第一 <b>La Vista 无限量海鲜丼早</b>（七分饱）→ 09:30 步行 10m 逛 <b>函馆朝市</b>（现钓活乌贼刺身；盯紧活蟹防掉包、慎买高价干货）。</div></div>
+        <div class="slot"><div class="k">11:15–13:45</div><div><b>跨社媒高赞出片二选一：</b>① <b>元町步行圈：</b>冲 <b>⭐ Angelique Voyage</b>（实查 12/29–31 照开 10–17，30 分钟草莓千层酥可丽饼，无堂食雪地现吃！）+ 八幡坂（10m 拍完）+ 公会堂/教堂 + 茶房菊泉；② <b>海雪大片线：</b>打车去 <b>⭐ 六花亭 渔火通店</b>（<b>先取 2F 海景咖啡号再逛 1F</b>，回程直接打车/Uber；避雷五棱郭店！）+ 登 <b>五棱郭塔</b>（09:00–18:00）。</div></div>
+        <div class="slot"><div class="k">14:30–16:30</div><div><b>⭐ 本地灵魂日归：谷地头温泉</b>（市电终点「谷地頭」走 5m 或打车 8m 约 <code>1,100 JPY ≈ 46 RMB</code>，<code>490 JPY/人</code>，男女对称：高/中温红褐铁泉 + 五棱郭星形露天风吕 + 男女桑拿！自带酒店毛巾）。</div></div>
+        <div class="slot"><div class="k">17:30–20:00</div><div><b>地道日式跨年夜大餐（须提前约）：</b>首选 <b>海鮮炉端 北乃路</b>（步行 3m，年中无休含 12/31，活鱼池炭炉包间，最终入店 19:30）或 <b>雅家</b> / <b>冨紗家</b>！饭后想补高空夜景可 <b>20:30 步行 4m 去西馆 8F <code>Le Mont Gagyu</code> 香槟酒廊</b>微醺出片！</div></div>
+        <div class="slot"><div class="k">21:30–00:30</div><div><b>跨年深夜弹性二选一：</b>① 精力足 → 23:20 步行/打车 8m 去 <b>函馆护国神社</b>（除夕终夜开山，00:00 击鼓跨年+雪夜初诣）；② 想放松 → 回 La Vista 22:00 吃免费夜鸣拉面 + 泡 <b>13F 顶楼露天海景雪汤</b> 迎接 2027！</div></div>
+      </div>
+      <div id="d6-b" class="pane">
+        <div class="slot"><div class="k">全天</div><div>若午后大雪停运市电：放弃五棱郭/渔火通，仅逛朝市 + Angelique 可丽饼 + 八幡坂，打车往返谷地头温泉（单程 8m），晚间步行 3m 吃 <b>北乃路 / 雅家</b> 跨年大餐，回 13F 雪汤跨年。</div></div>
+      </div>
+      <div id="d6-c" class="pane">
+        <div class="slot"><div class="k">全天</div><div>若除夕热门餐厅约满或想彻底躺平：傍晚去酒店旁 <b>长谷川商店（ハセガワストア）</b> 现烤招牌烤串便当 + Snaffle's 芝士蛋糕 + 函馆精酿啤酒，在房间看雪夜港景配红白歌会 + 13F 泡汤跨年！</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早 La Vista 已含 · 午/晚地道日式主场 · 夜宵 La Vista 免费）：</b><br>
+        • <b>早：</b><span class="pill ok">🏨 酒店已含</span> <b>La Vista 函馆湾 全网第一无限量海鲜丼早餐</b>（第 1 顿，七分饱留胃给朝市）<br>
+        • <b>午（除夕营业实查）：</b><span class="pill info">外食</span> 朝市现钓活乌贼 / <b>きくよ食堂</b>，或除夕照开的 <a href="https://yoichiya.info/zh-CN/" target="_blank" rel="noopener">うに専門店 世壱屋 函館駅前店（中文官网）</a>（官网确认 12/30–01/02 照开；跳转 TableCheck 遇代理 403 请换手机直连或电 <code>0138-86-7971</code>；⚠️ 小红书吐槽偏游客高价 9,460 JPY/2 份且偶不够甜）+ 必吃甜品 <b>Angelique Voyage</b> 30 分钟可丽饼 / <b>六花亭 渔火通店 2F</b><br>
+        • <b>跨年晚（地道日料主导 · ⚠️ 实测三家 12/31 均不开网约须电话锁位！）：</b><span class="pill warn">P0 尽早电话/酒店代订</span><br>
+        &nbsp;&nbsp;- <b>A 地道日料首选：</b>① <a href="https://www.centurymarina.com/dinner/" target="_blank" rel="noopener">海鮮炉端 北乃路 官网</a> / <a href="https://r.gnavi.co.jp/16auhuh00000/" target="_blank" rel="noopener">ぐるなび</a>（世纪滨海 2F，距酒店 <b>3m</b>，年中无休，12/29–1/3 关网约须致电 <code>0138-85-6972</code>，最终入店 19:30）；② <a href="https://hakodatehokuei-gaya.com/" target="_blank" rel="noopener">函館ダイニング 雅家 官网</a>（年中无休，12/31 关网约须电 <code>0138-22-1000</code>）；③ <a href="https://tabelog.com/hokkaido/A0105/A010501/1008098/" target="_blank" rel="noopener">はこだて ふさや 大門店（旧冨紗家）</a>（纯电约 <code>0138-26-0064</code>）<br>
+        &nbsp;&nbsp;- <b>饭后夜景加戏（取代西餐正餐）：</b>20:30 步行 4m 转场 <a href="https://restaurant.ikyu.com/146364" target="_blank" rel="noopener">西馆 8F Le Mont Gagyu</a>（一休 <code>◯</code> 有位，2,500–3,500 JPY 香槟夜景至 23:00）<br>
+        &nbsp;&nbsp;- <b>B 烤肉/实用兜底：</b>羊羊亭成吉思汗烤肉（距酒店 2m）/ 海光房（16–21 点）/ 金森红砖 <b>函馆啤酒馆</b>（17:30 入座 / 19:30 L.O.）<br>
+        &nbsp;&nbsp;- <b>C 躺平兜底：</b>长谷川烤串便当 + Snaffle's 芝士蛋糕回房跨年<br>
+        • <b>夜宵：</b><span class="pill gold">🍜 酒店免费</span> <b>La Vista 函馆湾 免费夜鸣拉面（22:00–23:00）+ 13F 泡汤后免费雪糕</b></div>
+    </div>
+  </article>
+
+  <!-- DAY 7 -->
+  <article class="day aom" id="d7">
+    <div class="head">
+      <div><span class="d">D7 · 01/01（周五 · 元旦）函馆 → 🚄 青函海底隧道 → 星野 青森屋</span><div class="sub">四段神仙无缝接力 · 宿星野青森屋（2 泊 4 食全锁）</div></div>
+      <div><span class="pill ok">はやぶさ 24 号 12:54→14:15</span><span class="pill ok">接站+晚餐+睡魔祭全锁</span></div>
+    </div>
+    <div class="body">
+      <div class="box buffer"><b>🛡️ 四段精准接力 &amp; 容错兜底：</b><br>
+        ① 11:00 退房打车 5m（约 <code>800 JPY ≈ 33 RMB</code>）至 JR 函馆站（留 50m 买便当+找站台）→ <b>12:05 函馆 Liner → 12:27 新函馆北斗</b>（<code>440 JPY</code> 刷 Suica，留 27m 换乘）。<br>
+        ② <b>12:54 <code>はやぶさ 24 号</code>（已出票 ✅）→ 14:15 抵八户</b>（1h21m 穿越 53.8km 青函海底隧道，车上吃海鲜便当！）。<br>
+        ③ <b>14:35 八户转 <code>青い森鉄道</code>（<code>680 JPY</code> 刷 Suica，仅等 20m）→ 15:03 抵三泽站</b>。<b>兜底：</b>若错过可坐下一班或八户打车 30m（约 <code>7,000 JPY ≈ 290 RMB</code>）绝不误 17:30 晚餐。<br>
+        ④ <b>15:10 三泽站西口乘免费接驳车（已预约 ✅）→ 15:13 准点抵大堂办入住</b>（兜底：打车 3m 约 <code>700 JPY ≈ 29 RMB</code>）。</div>
+      <div class="slot"><div class="k">08:30–11:00</div><div>自然醒二刷 La Vista 海鲜丼早餐 + 最后一轮海景汤，11:00 从容退房；在函馆站便当铺买 <b>海峡海鲜便当 / 螃蟹饭</b> 带上新干线。</div></div>
+      <div class="slot"><div class="k">15:30–17:15</div><div>换作务衣拍小红书/IG 爆火 <b>金鱼灯笼长廊</b> → 欢腾广场逛正月限定活动（见下方 8 大免预约必玩清单）→ 趁人少先泡 <b>浮汤「睡魔漂流灯笼」</b> + <b>青森睡魔桑拿</b>！</div></div>
+      <div class="slot"><div class="k">17:30–22:30</div><div><b>17:30 准点吃 <code>のれそれ食堂</code> 元旦自助晚餐（已订 ✅）</b> → 20:45 入场看 <b>21:00–22:00 陆奥祭屋睡魔祭演出（D19+D20 正中连座已付款 ✅）</b> → 散场夜游 <b>公园生肖睡魔雪灯</b> + <b>雪童子关东煮屋台</b> + <b>ヨッテマレ酒场</b>（21:00–23:00 免预约）微醺！</div></div>
+      <div class="box warn"><b>⭐ 青森屋 8 大免预约冬季/正月必玩活动备忘（D7 + D8 两晚随时打卡）：</b><br>
+        ① <b>浮汤睡魔漂流灯笼</b>（12/03–03/07 免费，雪池水上花灯夜场绝杀） ｜ ② <b>青森睡魔桑拿</b>（免费，10岁+，泡汤顺蒸！）<br>
+        ③ <b>公园生肖睡魔雪灯</b>（12/03–03/07 免费，6座生肖灯笼雪夜亮灯） ｜ ④ <b>雪童子关东煮屋台</b>（12/03–03/06 户外现买热关东煮）<br>
+        ⑤ <b>睡魔七福神盖章</b>（免费，欢腾广场7尊巨型睡魔+7处盖章纪念） ｜ ⑥ <b>巨型布袋尊福笑面</b>（免费，2米高扇形拼脸开运游戏）<br>
+        ⑦ <b>钓金枪鱼抽签</b>（趣味求签“大脂=大吉”+ 八幡马福扭蛋） ｜ ⑧ <b>苹果汁水龙头</b>（免费畅饮冰凉青森苹果汁！）</div>
+      <div class="box meal"><b>🍽️ 今日饮食（早 La Vista 已含 · 午新干线便当 · 晚青森屋已含已锁 ✅）：</b><br>
+        • <b>早：</b><span class="pill ok">🏨 酒店已含</span> <b>La Vista 函馆湾 无限量海鲜丼早餐</b>（第 2 顿）<br>
+        • <b>午：</b><span class="pill info">外食·车上吃</span> JR 函馆站内便当铺买 <b>海峡海鲜散寿司便当 / 函馆螃蟹饭</b>，带上 12:54 新干线穿海底隧道吃<br>
+        • <b>晚：</b><span class="pill ok">🏨 酒店已含·已锁 ✅</span> <b>星野青森屋 17:30 <code>のれそれ食堂</code> 元旦丰盛自助晚餐</b><br>
+        • <b>夜宵（自选）：</b>睡魔祭散场后可去园内 <b>ヨッテマレ酒场</b>（至 23:00）自费微醺</div>
+    </div>
+  </article>
+
+  <!-- DAY 8 -->
+  <article class="day aom" id="d8">
+    <div class="head">
+      <div><span class="d">D8 · 01/02（周六）星野青森屋 × 八户八食中心原味烤海鲜 &amp; 财运初诣</span><div class="sub">宿星野青森屋（07:00 早餐 + 17:45 晚餐全锁 ✅）</div></div>
+      <div><span class="pill ok">八食中心 01/02 正常初卖</span><span class="pill gold">⭐ 芜岛神社股市财运初诣</span></div>
+    </div>
+    <div class="body">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d8-a')">Plan A · 园内雪景 + 八食中心七厘村 + 芜岛彩蛋（主线）</button>
+        <button class="tab-btn" onclick="sw(this,'d8-b')">Plan B · 100% 彻底躺平不出园</button>
+        <button class="tab-btn" onclick="sw(this,'d8-c')">Plan C · 十和田户外大南瓜雪景短拍</button>
+      </div>
+      <div id="d8-a" class="pane active">
+        <div class="slot"><div class="k">07:00–11:15</div><div>吃已约 <b>07:00 自助早餐</b>（吃完可回房补觉或早泡晨汤，想晚起可于 01/01 抵店问前台调剂）→ 古牧雪景公园木桥拍马车/雪景、逗迎宾小马 + 问前台 <b>柴火炉马车</b> 候补；馆外 <b>「元汤」</b> 仅作顺路备选（小红书客观校准：偏简朴昭和老澡堂无雪景，主力留给本馆雪夜 <b>浮汤</b> + <b>青森睡魔桑拿</b>！）。</div></div>
+        <div class="slot"><div class="k">11:30–15:45</div><div><b>⭐ 独特体验：八户「八食中心」新春初卖（01/02 09:00 开 / 17:00 收摊！）</b><br>青之森铁道至 <b>JR 八户站</b>（⚠️ 勿混本八户站！）→ <b>东口 4 号站台乘八食 100 日元巴士</b>（11:45 / 12:30 / 13:30 去，13:55 / 14:55 / 15:40 回，刷 Suica）→ <b>「七厘村」</b> 交炭炉费 <code>500 JPY/人</code>（限时 2h），去海鲜摊买时<b>务必说“BBQ”</b>（才清内脏给锡纸），<b>只买海胆/扇贝/大虾吃鲜甜原味，别蘸偏咸桌盐！</b><br><b>🎯 隐藏彩蛋：</b>若提前 10:30 出门，可顺游八户海边 <b>「蕪嶋神社（芜岛神社）」</b>（「蕪」同「株」，日本知名<b>股市飙升/财运初诣圣地</b>！）。搭 14:55 巴士返程，16:00 稳回青森屋。</div></div>
+        <div class="slot"><div class="k">17:45–22:00</div><div>二刷雪夜「浮汤」+ <b>青森睡魔桑拿</b> → <b>17:45 吃 <code>のれそれ食堂</code> 晚餐（已订 ✅）</b> → 补刷 <b>雪童子关东煮屋台 / 睡魔七福神盖章 / 巨型布袋尊福笑面 / 公园生肖睡魔雪灯</b>，22:30 前早睡备战次早 08:30 送机！</div></div>
+      </div>
+      <div id="d8-b" class="pane">
+        <div class="slot"><div class="k">全天</div><div>零奔波彻底回血：上午浮汤 + 雪景公园 → 中午欢腾广场苹果派/简餐或三泽站旁拉面 → 下午馆内 <b>八幡马彩绘 / 苹果游艺三项 (~2,000 JPY)</b> + 雪夜浮汤连泡 → 17:45 晚餐 + 酒场小酌早睡。</div></div>
+      </div>
+      <div id="d8-c" class="pane">
+        <div class="slot"><div class="k">12:00–15:30</div><div>⚠️ 十和田现代美术馆 01/02 <b>室内休馆</b>，仅户外艺术广场（草间弥生巨型圆点南瓜等雪中装置）免费开放；仅限特别偏爱户外建筑摄影且愿意打车往返（~35m/程）时选择。</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早/晚青森屋已含 · 午八户原味烤海鲜）：</b><br>
+        • <b>早：</b><span class="pill ok">🏨 酒店已含·已锁 ✅</span> <b>星野青森屋 07:00 <code>のれそれ食堂</code> 自助早餐</b>（含餐 0 JPY 留桌，01/01 抵店可问调晚）<br>
+        • <b>午：</b><span class="pill info">外食</span> <b>A 强烈推荐：</b>八户八食中心 · <b>七厘村炭火自烤海鲜</b>（500 JPY/人，买海鲜说 BBQ、只吃<b>海胆/扇贝/大虾</b>原味勿蘸桌盐；或势登鮨 / 回转寿司） ｜ <b>B 不出园：</b>三泽站旁食堂/拉面，或青森屋欢腾广场轻食+苹果派<br>
+        • <b>晚：</b><span class="pill ok">🏨 酒店已含·已锁 ✅</span> <b>星野青森屋 17:45 <code>のれそれ食堂</code> 自助晚餐</b><br>
+        • <b>夜宵（自选）：</b>园内 <b>ヨッテマレ酒场</b>（至 23:00，建议 22:30 前早睡备战次早送机）</div>
+    </div>
+  </article>
+
+  <!-- DAY 9 -->
+  <article class="day tyo" id="d9">
+    <div class="head">
+      <div><span class="d">D9 · 01/03（周日 · 返程日）三泽 → 羽田慢享 → 成田 T3 返沪</span><div class="sub">0 东京过夜 · 羽田→成田留足 8 小时 05 分超厚容错</div></div>
+      <div><span class="pill ok">08:30 送机 + JL152 已锁</span><span class="pill info">IJ005 19:20 NRT T3→22:00 浦东</span></div>
+    </div>
+    <div class="body">
+      <div class="box buffer"><b>🛡️ 返程日精准接力 &amp; 双重防堵车兜底：</b><br>
+        ① <b>07:15 已约免费早餐（已订 ✅）</b> → <b>08:30 已订免费送机巴士</b> → 08:50 抵三泽机场（提前 60m）→ <b>JL152 09:50→11:15 落羽田 T1</b>。<br>
+        ② 取箱乘免费摆渡车赴 <b>羽田 T3</b> 寄存行李（12:00–14:20 慢享午饭+扫货 / 泡泉天空之汤）。<br>
+        ③ <b>14:40 羽田 T3（1F 5号站台）乘已出票利木津直达大巴（<code>7,200 JPY/2人 ≈ 299 RMB</code>，每人 2 件 30kg 大箱）→ 16:07 直抵成田 T3</b>（距 19:20 起飞留足 <b>3h13m</b>，防 01/03 元旦高速堵车！）。<br>
+        ④ <b>双重兜底：</b>大巴下一班 <code>15:40→17:00</code>；若高速严重事故封路，立刻走羽田 T3 地下站 <b>京急快特直通京成 Access 特急</b>（~95m 全程轨道不堵车，成田 T2 走 10m 或免费车 3m 至 T3）。</div>
+      <div class="box danger"><b>🚨 春秋日本 IJ005（成田 T3）严控称重警告：</b>T3 为廉航专楼，提前 45–50m 截载，<b>手提 7kg（含免税品合并称重）与托运重量卡得极严！</b>请务必 16:30 办托运前把大件重物装进托运行李箱，过安检后再买液体免税品！</div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="sw(this,'d9-a')">Plan A · 羽田 T3 江户小路午饭 + 花园扫货（主线）</button>
+        <button class="tab-btn" onclick="sw(this,'d9-b')">Plan B · 羽田「泉天空之汤」看富士山+飞机收官泡汤</button>
+      </div>
+      <div id="d9-a" class="pane active">
+        <div class="slot"><div class="k">12:00–14:20</div><div>直通 <b>羽田机场花园 1F</b> 吃 1/3 正月照开的收官神店（花山 5cm 宽乌冬或四代目菊川一整条鳗鱼饭）→ 顺买伴手礼/药妆 → 上 T3 4F 复古 <b>江户小路·日本桥木桥</b> &amp; 5F 展望台（冬晴望富士山！）→ 14:25 取箱等 14:40 利木津大巴。</div></div>
+      </div>
+      <div id="d9-b" class="pane">
+        <div class="slot"><div class="k">12:00–14:20</div><div>步行 3m 直入羽田机场花园顶楼 <b>「泉天空之汤」</b>：晴天可边泡露天温泉边远眺 <b>富士山 + 飞机起降</b>，在馆内吃顿御膳后 14:25 取箱乘大巴赴成田 T3！</div></div>
+      </div>
+      <div class="box meal"><b>🍽️ 今日饮食（早青森屋已含 · 午羽田花园 1/3 照开 · 晚成田 T3 美食区必看！）：</b><br>
+        • <b>早：</b><span class="pill ok">🏨 酒店已含·已锁 ✅</span> <b>07:15 星野青森屋 最后一顿自助早餐</b>（0 JPY 含餐留桌已锁，吃完从容赶 08:30 送机）<br>
+        • <b>午（羽田花园 1F / T3 江户小路 · 实查 01/03 照开）：</b><span class="pill info">外食</span> <b>A 封神二选一：</b><b>五代目 花山うどん</b>（5cm 鬼ひも川宽乌冬，11:00–15:30）或 <b>うなぎ四代目菊川</b>（备长炭一整条鳗鱼饭，11:00–22:00 通营！） ｜ <b>B 江户小路：</b>つるとんたん / 焼肉チャンピオン / 六厘舍 ｜ <b>C 泡汤吃：</b>泉天空之汤馆内御膳<br>
+        • <b>晚（成田 T3 2F 大型美食广场）：</b><span class="pill no">廉航无餐·必看</span> 春秋日本 <code>IJ005</code>（19:20–22:00）无免费机上餐，<b>16:30–18:50 办完托运先吃饱再登机</b>——精选：<b>仙臺たんや利久（仙台厚切牛舌！）</b>、<b>ぼてぢゅう屋台（大阪烧/章鱼烧）</b>、<b>宮武讃岐うどん</b> 或 <b>TATSU SUSHI</b>！</div>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 3. 可勾选行前必办清单 ============ -->
+<section id="todo">
+  <h2>3. 行前必办交互清单（本地自动保存勾选进度）</h2>
+  <div class="card" id="checklist">
+    <label class="check-item done"><input type="checkbox" data-id="c2" checked><span><span class="pill ok">已出票 ✅</span> <b>12/27 15:18 新千岁国内 1F（20・21号）→ 17:07 定山溪温泉东 2 丁目</b>（7,000 JPY）</span></label>
+    <label class="check-item done"><input type="checkbox" data-id="c4" checked><span><span class="pill ok">已出票 ✅</span> <b>12/29 13:40 札幌駅前 7 号站（日本生命札幌大厦前）→ 15:21 登别温泉中央</b>（2001便，7,600 JPY）</span></label>
+    <label class="check-item done"><input type="checkbox" data-id="c7" checked><span><span class="pill ok">已出票 ✅</span> <b>01/03 14:40 羽田 T3（1F 5号站台）→ 16:07 成田 T3 利木津直达大巴</b>（7,200 JPY）</span></label>
+    <label class="check-item done"><input type="checkbox" data-id="c1" checked><span><span class="pill ok">已退订 ✅</span> Dormy 官网旧 0 元兜底 <b>12/26–29 苫小牧多美迎</b>（12/10 已免费退清）</span></label>
+    <label class="check-item done"><input type="checkbox" data-id="c6" checked><span><span class="pill ok">已预约 ✅</span> <b>01/01 15:10 三泽站（西口）→ 青森屋免费接站巴士</b>（12/10 已于 Asoview 订妥）</span></label>
+    <label class="check-item done"><input type="checkbox" data-id="c11" checked><span><span class="pill ok">已预约 ✅</span> <b>青森屋 01/02 07:00 &amp; 01/03 07:15 早餐入场时段</b>（Asoview 含餐 0 JPY 免费留桌，12/23 已锁）</span></label>
+    <label class="check-item"><input type="checkbox" data-id="c3"><span><span class="pill warn">P0 12/27前台约</span> <b>12/27 17:10 办入住直接亮 D4 日文约车卡给前台</b>：提前 40h 请酒店前台电约 <b>12/29 10:00 冬季定额出租车</b>（直达札幌站南口约 11,100 JPY≈460 RMB / 至真驹内地铁站约 7,500 JPY≈310 RMB；若均满则 08:40 走始发站 <code>定山渓車庫前</code> 乘公交）</span></label>
+    <label class="check-item"><input type="checkbox" data-id="c5"><span><span class="pill warn">P0 实测核验</span> 锁 <b>12/30 &amp; 12/31 函馆日式大餐</b>：<b>12/30 晚</b>可直接网约 <a href="https://tabelog.com/hokkaido/A0105/A010501/1076730/" target="_blank" rel="noopener">雅家 ベイエリア店 Tabelog</a>（实测 ○ ✅）或电约 <a href="https://tabelog.com/hokkaido/A0105/A010501/1008098/" target="_blank" rel="noopener">ふさや（旧冨紗家）</a> <code>0138-26-0064</code>；<b>12/31 晚</b>北乃路（<a href="https://www.centurymarina.com/dinner/" target="_blank" rel="noopener">官网</a> / <a href="https://r.gnavi.co.jp/16auhuh00000/" target="_blank" rel="noopener">ぐるなび</a>，电 <code>0138-85-6972</code>）与雅家均关网约须致电/请酒店代订 + 可选一休直订 <a href="https://restaurant.ikyu.com/146364" target="_blank" rel="noopener">8F Le Mont Gagyu</a>；12/31 午海胆见 <a href="https://yoichiya.info/zh-CN/" target="_blank" rel="noopener">世壱屋中文官网</a>（TableCheck 遇代理 403 换手机直连或电 <code>0138-86-7971</code>）；<a href="https://begirama.com/" target="_blank" rel="noopener">BEGIRAMA</a> 为 <code>予約不可</code> 纯排队</span></label>
+    <label class="check-item"><input type="checkbox" data-id="c8"><span><span class="pill info">P1 建议约</span> 预约 <b>12/26 20:45 大阪心斋桥周六深夜烤肉</b>：<a href="https://matsusaka-projects.com/" target="_blank" rel="noopener">松阪牛焼肉 M 官网</a>（手机直连免手续费或电 <code>06-6211-2917</code>；中文代订实测 12/26 21:00 有位 ✅：<a href="https://mycon-jp.net/reservation/yakiniku-m-namba/zh-CN" target="_blank" rel="noopener">难波店</a> / <a href="https://mycon-jp.net/reservation/yakiniku-m-houzenji/zh-CN" target="_blank" rel="noopener">法善寺横丁店</a>，收 1,650 JPY/人）或 <b>板前焼肉 一斗</b></span></label>
+    <label class="check-item"><input type="checkbox" data-id="c9"><span><span class="pill warn">P1 必核</span> 核对 <b>9C6581 / GK153 / IJ005</b> 三段廉航均已买足 20kg 托运额，并记好 7kg 手提限重</span></label>
+    <label class="check-item"><input type="checkbox" data-id="c10"><span><span class="pill ok">P2 出发前</span> 填好 <b>Visit Japan Web</b> 截屏入境/海关码 + Apple Wallet 充好 Suica（建议 5,000 JPY/人）+ 查定山溪官网二见吊桥冬季开放公告</span></label>
+  </div>
+</section>
+
+<footer class="foot">
+  文档定位：Avatar <code>03-life/travel/trips/2026-12-japan-hokkaido/itinerary.html</code>（纯脱敏轻量单文件离线版 · 无订单凭证码/密码/手机号）· 最后核验：2026-12-25（含定山溪返札幌前台定额出租车方案与日文沟通卡 + 青森屋全时段餐饮与 8 大活动）
+</footer>
+
+</main>
+
+<script>
+function sw(btn, id){
+  const body = btn.closest('.body');
+  body.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  body.querySelectorAll('.pane').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+function filterTr(btn, st){
+  document.querySelectorAll('#tr-filters .tab-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#tr-table tbody tr').forEach(tr=>{
+    tr.style.display = (st === 'all' || tr.dataset.st === st) ? '' : 'none';
+  });
+}
+(function(){
+  const key = 'jp2026_da_checklist_v1';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e){}
+  document.querySelectorAll('#checklist input[type=checkbox]').forEach(cb=>{
+    const id = cb.dataset.id;
+    if(saved[id]){ cb.checked = true; cb.closest('.check-item').classList.add('done'); }
+    cb.addEventListener('change', ()=>{
+      saved[id] = cb.checked;
+      cb.closest('.check-item').classList.toggle('done', cb.checked);
+      try { localStorage.setItem(key, JSON.stringify(saved)); } catch(e){}
+    });
+  });
+})();
+</script>
+</body>
+</html>
